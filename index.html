@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#06101d" />
+  <meta name="description" content="ND Auto Mixing - phần mềm điều khiển mixer số X32 / M32 / XR / MR, kèm AFB chống hú, Auto Fader, Auto FX và Dynamic Vocal." />
+  <title>ND Auto Mixing</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8LJM4GCVJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-8LJM4GCVJ');
+  </script>
+  <style>
+    :root{
+      --bg:#050914;--bg2:#07111f;--panel:#0a1424;--panel2:#0d192b;
+      --line:#1d304b;--text:#f4f7ff;--muted:#9cadc4;--cyan:#16e7e7;
+      --blue:#4b7cff;--violet:#8255ff;--green:#37e08b;--yellow:#f7c84a;
+      --shadow:0 24px 70px rgba(0,0,0,.42)
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:linear-gradient(180deg,#040914 0%,#06101b 48%,#040913 100%);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.container{width:min(1180px,calc(100% - 36px));margin:auto}
+    .site-header{position:sticky;top:0;z-index:50;background:rgba(4,9,20,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(98,129,178,.18)}
+    .nav{height:68px;display:flex;align-items:center;gap:28px}.brand{display:flex;align-items:center;gap:11px;margin-right:auto}.mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:900;font-size:21px;background:linear-gradient(135deg,#8f4dff,#4c7cff 55%,#12e5df);box-shadow:0 0 28px rgba(91,93,255,.32)}
+    .brand strong{display:block;letter-spacing:.7px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px;margin-top:2px}.navlinks{display:flex;gap:24px;color:#b8c5d8;font-size:14px}.navlinks a:hover{color:white}.lang{font-size:12px;color:#8ea1ba}.nav-download{padding:10px 16px;border:1px solid rgba(86,116,255,.5);border-radius:10px;background:linear-gradient(135deg,#6755ff,#2679ff);font-size:13px;font-weight:700;box-shadow:0 10px 30px rgba(63,74,255,.25)}
+    .hero{position:relative;overflow:hidden;border-bottom:1px solid rgba(105,134,180,.14)}.hero:before{content:"";position:absolute;inset:-220px -120px auto 40%;height:650px;background:radial-gradient(circle,rgba(61,84,255,.30),rgba(7,17,31,0) 66%);pointer-events:none}.hero-grid{min-height:680px;display:grid;grid-template-columns:1.02fr .98fr;gap:70px;align-items:center;padding:72px 0 60px}.kicker{display:inline-flex;align-items:center;gap:9px;color:#7fd8ff;font-size:11px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase}.kicker:before{content:"";width:26px;height:1px;background:#2be4e8}.hero h1{font-size:clamp(48px,6.3vw,82px);line-height:.93;margin:20px 0 18px;letter-spacing:-3px}.hero h1 span{display:block;font-size:.42em;letter-spacing:-1px;margin-top:18px;color:#f1f5ff}.lead{font-size:18px;line-height:1.65;color:#aebed1;max-width:610px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;border:1px solid #2a405f;font-weight:800;font-size:14px}.btn-primary{border-color:transparent;background:linear-gradient(135deg,#8d49ff,#4569ff 55%,#18bfff);box-shadow:0 13px 38px rgba(77,71,255,.30)}.btn-ghost{background:rgba(10,20,36,.66)}.mini-meta{margin-top:29px;display:flex;gap:20px;flex-wrap:wrap;color:#96abc2;font-size:12px}.mini-meta b{color:#d9e7f6;font-weight:700}
+    .product-stage{position:relative;display:flex;justify-content:center;align-items:center;min-height:610px;padding-top:42px}.product-stage:before{content:"";position:absolute;width:88%;height:90%;border-radius:40px;background:radial-gradient(circle at center,rgba(27,111,255,.24),rgba(8,19,34,0) 70%);filter:blur(8px)}.app-shot{position:relative;z-index:2;display:block;width:min(525px,98%);max-height:625px;object-fit:contain;filter:drop-shadow(0 32px 40px rgba(0,0,0,.60));border-radius:4px}.real-badge{position:absolute;z-index:3;left:50%;top:2%;transform:translateX(-50%);white-space:nowrap;padding:8px 11px;border-radius:9px;border:1px solid rgba(51,224,139,.45);background:rgba(5,15,26,.88);color:#70efa9;font-size:11px;font-weight:800;letter-spacing:.7px}
+    .section{padding:82px 0;border-bottom:1px solid rgba(105,134,180,.12)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:30px}.section-head h2{font-size:34px;margin:7px 0 0;letter-spacing:-1.1px}.section-head p{max-width:560px;color:var(--muted);line-height:1.6;margin:0}.platform-grid,.feature-grid,.steps,.account-grid,.faq-grid{display:grid;gap:16px}.platform-grid{grid-template-columns:1fr 1fr}.card{background:linear-gradient(180deg,rgba(14,28,48,.96),rgba(8,18,31,.96));border:1px solid #1a3554;border-radius:16px;padding:22px;box-shadow:0 16px 44px rgba(0,0,0,.15)}.card.featured{border-color:#3077ff;box-shadow:0 0 0 1px rgba(51,119,255,.12),0 18px 50px rgba(23,79,194,.15)}.osrow{display:flex;align-items:center;gap:13px}.osicon{width:46px;height:46px;border-radius:12px;background:#0e2542;display:grid;place-items:center;font-size:25px}.card h3{margin:0;font-size:20px}.badge{margin-left:auto;font-size:10px;padding:5px 8px;border-radius:999px;background:rgba(61,223,138,.12);color:#64ec9c;border:1px solid rgba(61,223,138,.28)}.badge.wait{background:rgba(101,118,155,.12);color:#b5c0d2;border-color:#2b3d58}.card p{color:#9fb0c5;line-height:1.55;font-size:14px}.version{display:flex;justify-content:space-between;padding:13px 0;border-top:1px solid #1a2e47;border-bottom:1px solid #1a2e47;margin:16px 0}.download-note{font-size:11px;color:#6f849e;margin-top:10px}.disabled{opacity:.7}.disabled .btn{pointer-events:none;color:#778ca5;background:#0a1626}
+    .feature-grid{grid-template-columns:repeat(4,1fr)}.feature{min-height:160px}.feature .ico{width:42px;height:42px;border-radius:12px;border:1px solid #285389;background:linear-gradient(135deg,#142b4c,#101f36);display:grid;place-items:center;color:#59e5f4;font-size:13px;font-weight:900}.feature h3{font-size:16px;margin:14px 0 8px}.feature p{font-size:13px;margin:0;color:#93a6bb}.status{display:inline-block;margin-top:12px;font-size:10px;color:#84a2c2}.status.live{color:#4ce28b}.status.verify{color:#f1c85f}.support-groups{display:grid;grid-template-columns:1.25fr 1fr .75fr;gap:16px}.support-box h3{font-size:15px;margin:0 0 14px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{padding:8px 10px;border-radius:9px;border:1px solid #274466;background:#0a1829;color:#c7d4e3;font-size:12px}.chip.ok{border-color:rgba(50,215,132,.35);color:#7aeca9}.chip.verify{border-color:rgba(245,198,65,.35);color:#f4d474}.support-note{font-size:12px;color:#7f94ab;margin-top:14px;line-height:1.55}
+    .steps{grid-template-columns:repeat(3,1fr)}.step span{font-size:11px;color:#50d5ed;font-weight:900}.step h3{margin:10px 0 8px}.step p{margin:0;color:#94a7bc;line-height:1.55;font-size:14px}.account-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center}.account-visual{border:1px solid #223b58;background:#081422;border-radius:18px;padding:24px;min-height:280px;display:flex;align-items:center;justify-content:center}.account-ui{width:100%;max-width:440px}.account-line{display:flex;gap:10px;margin:10px 0}.account-label{width:112px;color:#84a2bd;font-size:12px}.account-value{flex:1;padding-bottom:8px;border-bottom:1px solid #1e344f;color:#d9e6f2;font-size:12px}.account-grid{grid-template-columns:repeat(2,1fr)}.account-card b{color:#46d7ee}.account-card h3{font-size:15px;margin:8px 0}.account-card p{font-size:13px;color:#93a7bb;margin:0;line-height:1.5}
+    .updates{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.update-card{position:relative}.update-card time{display:block;color:#6f849c;font-size:11px;margin-top:18px}.faq-grid{grid-template-columns:repeat(2,1fr)}.faq h3{font-size:15px;margin:0 0 8px}.faq p{font-size:13px;color:#94a7bb;line-height:1.55;margin:0}.cta{padding:58px 0 72px}.cta-box{border:1px solid #2f5ea0;background:linear-gradient(100deg,#0a1a2d,#0c1630 55%,#1e1450);border-radius:18px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:28px;box-shadow:var(--shadow)}.cta-box h2{margin:4px 0 7px;font-size:28px}.cta-box p{margin:0;color:#a6b6cb}.footer{padding:28px 0 40px;border-top:1px solid #14253c}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;color:#74889f;font-size:12px}.legal{display:flex;gap:18px}
+    .free-app{margin-top:0;display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}.free-app ul{margin:14px 0 0;padding-left:18px;color:#9fb0c5;font-size:14px;line-height:1.7}.free-app .download-note a{color:#7fd8ff}@media(max-width:980px){.free-app{grid-template-columns:1fr}}
+    @media(max-width:980px){.navlinks{display:none}.hero-grid{grid-template-columns:1fr;gap:16px;padding-top:54px}.hero-copy{text-align:center}.lead{margin-inline:auto}.actions,.mini-meta{justify-content:center}.product-stage{min-height:520px}.platform-grid,.support-groups{grid-template-columns:1fr}.feature-grid{grid-template-columns:repeat(2,1fr)}.account-wrap{grid-template-columns:1fr}.updates{grid-template-columns:1fr 1fr}}
+    @media(max-width:620px){.container{width:min(100% - 24px,1180px)}.nav{height:62px}.nav-download{display:none}.hero h1{letter-spacing:-2px}.section{padding:62px 0}.section-head{display:block}.section-head p{margin-top:12px}.feature-grid,.steps,.account-grid,.faq-grid,.updates{grid-template-columns:1fr}.product-stage{min-height:500px;padding-top:42px}.app-shot{width:92%;max-height:500px}.real-badge{top:1%;font-size:10px}.cta-box,.footer-row{display:block}.cta-box .btn{margin-top:18px}.legal{margin-top:12px;flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top"><span class="mark">ND</span><span><strong>ND AUTO MIXING</strong><small>SMART AUDIO SOLUTIONS</small></span></a>
+      <nav class="navlinks"><a href="#ecosystem">Hệ sinh thái</a><a href="#download">Tải app</a><a href="#support">Mixer hỗ trợ</a><a href="#updates">Cập nhật</a><a href="#contact">Liên hệ</a></nav>
+      <span class="lang">VI | EN</span>
+      <a class="nav-download" href="#download">⊞ &nbsp; Tải Windows</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="kicker">ND AUTO MIXING</div>
+          <h1>ND Auto Mixing<span>Phần mềm hỗ trợ mixer số</span></h1>
+          <p class="lead">Hỗ trợ phát hiện và xử lý điểm hú trực tiếp trên các mixer tương thích. Tập trung vào thao tác gọn, phản hồi nhanh và giữ giọng hát tự nhiên.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#download">⊞ &nbsp; Tải app Windows</a>
+            <a class="btn btn-ghost" href="#guide">Xem cách sử dụng</a>
+          </div>
+          <div class="mini-meta"><span><b>v1.0.213</b> ND Auto Mixing</span><span>Windows 10/11 64-bit</span><span>Đăng ký & xác nhận email</span></div>
+        </div>
+        <div class="product-stage">
+          <span class="real-badge">GIAO DIỆN APP THẬT · ND AUTO MIXING</span>
+          <a href="nd_auto_mixing_screen.jpg" target="_blank" rel="noopener" style="position:relative;z-index:2;display:block;width:100%"><img class="app-shot" src="nd_auto_mixing_screen.jpg" alt="Giao diện thật ND Auto Mixing: X32 / M32 và XR / MR, AFB, Dynamic EQ, Auto Fader, Auto FX, Live Host" style="width:100%;max-width:640px;max-height:none;margin:0 auto" /></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">TẢI ỨNG DỤNG</span><h2>Sẵn sàng trên Windows</h2></div><p>Khách tải app, đăng ký tài khoản bằng email, xác nhận email rồi đăng nhập. Các bản cập nhật sau được kiểm tra trực tiếp trong ứng dụng.</p></div>
+        <div class="platform-grid">
+          <article class="card featured"><div class="osrow"><div class="osicon">⊞</div><div><h3>ND Auto Mixing</h3><small>Windows 10/11 · 64-bit · X32 / M32 / XR / MR</small></div><span class="badge">Mới</span></div><p>Một app điều khiển mixer X32 / M32 và XR / MR, kèm AFB, Auto Fader, Auto FX, Dynamic Vocal và Live Host. Có nút CẬP NHẬT ngay trong app.</p><div class="version"><span>Phiên bản</span><b>v1.0.213</b></div><a class="btn btn-primary" style="width:100%" href="https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.213/NAUDIO_SMART_MIXING_v1.0.213.zip">Tải ND Auto Mixing</a><div class="download-note">Giải nén ra một thư mục, chạy NAUDIO.Mixing.Desktop.exe (bản 1.0.213 còn tên file cũ, tên mới có ở bản cập nhật kế tiếp). Đăng nhập bằng tài khoản ND Auto Mixing (vẫn là tài khoản cũ). Khoảng 231 MB.</div></article>
+          <article class="card featured" id="lite"><div class="osrow"><div class="osicon">⊞</div><div><h3>ND Auto Mixing Lite</h3><small>Windows 10/11 · 64-bit · XR12 / XR16 / MR12</small></div><span class="badge">Nhẹ máy</span></div><p>Bản nhẹ cho máy cấu hình thấp, dành riêng cho XR12 / XR16 / MR12: đủ các trang điều khiển mixer cùng AFB, Auto Fader, Auto FX và Dynamic Vocal. Không kèm Live Host. Dùng chung tài khoản ND Auto Mixing, có nút CẬP NHẬT riêng.</p><div class="version"><span>Phiên bản</span><b>v1.0.230</b></div><a class="btn btn-primary" style="width:100%" href="https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-lite-v1.0.230/NAUDIO_SMART_MIXING_LITE_v1.0.230.zip">Tải bản Lite</a><div class="download-note">Giải nén ra một thư mục, chạy NAUDIO.Mixing.Desktop.exe (bản 1.0.230 còn tên file cũ). Đăng nhập bằng tài khoản ND Auto Mixing (vẫn là tài khoản cũ). Khoảng 123 MB.</div></article>
+          <article class="card disabled"><div class="osrow"><div class="osicon">⌘</div><div><h3>macOS</h3><small>Apple Silicon / Intel theo bản phát hành</small></div><span class="badge wait">Sắp phát hành</span></div><p>Đang hoàn thiện đóng gói và kiểm tra trải nghiệm cài đặt.</p><a class="btn" style="width:100%" href="#">Chưa mở tải</a></article>
+          <article class="card disabled"><div class="osrow"><div class="osicon">◆</div><div><h3>Android</h3><small>Điện thoại / máy tính bảng</small></div><span class="badge wait">Sắp phát hành</span></div><p>Đang tối ưu giao diện và luồng sử dụng trên thiết bị di động.</p><a class="btn" style="width:100%" href="#">Chưa mở tải</a></article>
+        </div>
+        <div class="section-head" style="margin-top:56px"><div><span class="kicker">ỨNG DỤNG MIỄN PHÍ</span><h2>YouTube Play 5in1</h2></div><p>Bản miễn phí, không cần key hay tài khoản. Phát nhạc và video cho sự kiện: YouTube ra màn LED, PAD nhạc lễ, điều khiển bằng điện thoại.</p></div>
+        <article class="card featured free-app" id="youtube5in1">
+          <div>
+            <div class="osrow"><div class="osicon">▶</div><div><h3>YouTube Play 5in1</h3><small>Windows 10/11 · 64-bit · Không cần key</small></div><span class="badge">Miễn phí</span></div>
+            <ul>
+              <li>Phát video YouTube ra màn phụ / LED toàn màn hình; tìm bài và xếp hàng đợi ngay trong app.</li>
+              <li>Khung điều khiển: tạm dừng / phát, lùi / tới 10 giây, bài kế, thanh tua, âm lượng.</li>
+              <li>12 PAD và cửa sổ 100 PAD cho nhạc lễ (mp3 / wav hoặc link YouTube), bấm phím 1–9.</li>
+              <li>Tab NhạcSống, Lời Nhạc, Tab Trống trong cùng một cửa sổ.</li>
+              <li>Điều khiển từ xa bằng điện thoại: bấm Mã QR, điện thoại cùng Wi-Fi quét mã.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="version" style="margin-top:0"><span>Phiên bản</span><b>30.11.2026</b></div>
+            <a class="btn btn-primary" style="width:100%" href="https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/youtube5in1-v2026.11.30/YoutubePlay5in1_v2026.11.30.zip">Tải YouTube Play 5in1 (miễn phí)</a>
+            <div class="download-note">Giải nén ra một thư mục, chạy YoutubePlay5in1.exe. Khoảng 4,1 MB. Cần <a href="https://dotnet.microsoft.com/download/dotnet/8.0" target="_blank" rel="noopener">.NET 8 Desktop Runtime (x64)</a>: máy chưa có thì Windows hiện đường tải. Lần đầu Windows hỏi tường lửa: tick cả 2 ô (Private và Public) để điện thoại điều khiển được.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="ecosystem">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">ND AUTO MIXING ECOSYSTEM</span><h2>Hệ sinh thái công cụ ND Auto Mixing</h2></div><p>AFB là module đang có. Các module còn lại là định hướng phát triển và chỉ được mở khi hoàn thiện đủ để sử dụng thực tế.</p></div>
+        <div class="feature-grid">
+          <article class="card feature"><div class="ico">AFB</div><h3>ND Auto Mixing AFB</h3><p>Phát hiện điểm hú, notch R1–R4, tùy chỉnh độ nhạy và ưu tiên giữ vocal.</p><span class="status live">● Đã có · trong ND Auto Mixing v1.0.213</span></article>
+          <article class="card feature"><div class="ico">RT</div><h3>Auto Routing</h3><p>Hỗ trợ thiết lập routing nhanh, giảm thao tác lặp khi cấu hình hệ thống.</p><span class="status">Đang phát triển</span></article>
+          <article class="card feature"><div class="ico">RTA</div><h3>Smart Tune / RTA</h3><p>Phân tích phổ và hỗ trợ gợi ý cân chỉnh dựa trên dữ liệu đo.</p><span class="status">Định hướng</span></article>
+          <article class="card feature"><div class="ico">PH</div><h3>Auto Phase</h3><p>Hướng tới hỗ trợ kiểm tra pha, delay và tương quan giữa các vùng loa.</p><span class="status">Định hướng</span></article>
+          <article class="card feature"><div class="ico">FD</div><h3>Auto Fader</h3><p>Hỗ trợ quản lý mức tín hiệu và thao tác fader theo ngữ cảnh vận hành.</p><span class="status">Đang phát triển</span></article>
+          <article class="card feature"><div class="ico">FX</div><h3>ND Auto Mixing FX</h3><p>FX dành cho vocal live, mở rộng theo từng module khi đủ ổn định.</p><span class="status">Định hướng</span></article>
+          <article class="card feature"><div class="ico">VA</div><h3>Voice Assistant</h3><p>Hướng tới hỗ trợ điều khiển và setup mixer bằng giọng nói.</p><span class="status">Định hướng</span></article>
+          <article class="card feature"><div class="ico">+</div><h3>Module mở rộng</h3><p>Một tài khoản ND Auto Mixing dùng để quản lý các module được cấp quyền sau này.</p><span class="status">Mở rộng</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">MIXER HỖ TRỢ</span><h2>Trạng thái tương thích rõ ràng</h2></div><p>Không gộp tất cả model vào cùng một mức xác nhận. Các model đã test thực tế được tách riêng với model đang xác minh.</p></div>
+        <div class="support-groups">
+          <article class="card support-box"><h3>Đã test thực tế</h3><div class="chips"><span class="chip ok">Behringer XR12</span><span class="chip ok">XR16</span><span class="chip ok">XR18</span><span class="chip ok">Midas MR12</span><span class="chip ok">MR18</span><span class="chip ok">Behringer X32</span></div></article>
+          <article class="card support-box"><h3>Có trong hệ thống</h3><div class="chips"><span class="chip">Behringer X18</span><span class="chip">Midas M32</span></div></article>
+          <article class="card support-box"><h3>Đang xác minh</h3><div class="chips"><span class="chip verify">Allen & Heath QU-32</span></div></article>
+        </div>
+        <p class="support-note">Khả năng tương thích còn phụ thuộc firmware, mạng và cấu hình mixer. QU-32 hiện chưa chốt trạng thái hỗ trợ chính thức cho khách cho đến khi hoàn tất test thực tế.</p>
+      </div>
+    </section>
+
+    <section class="section" id="guide">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">BẮT ĐẦU</span><h2>3 bước để sử dụng</h2></div></div>
+        <div class="steps"><article class="card step"><span>01</span><h3>Tải app</h3><p>Tải ND Auto Mixing (bản đầy đủ hoặc bản Lite), giải nén ra một thư mục và mở file chạy trong đó.</p></article><article class="card step"><span>02</span><h3>Đăng ký & xác nhận email</h3><p>Tạo tài khoản bằng email thật, mở mail xác nhận rồi quay lại app đăng nhập.</p></article><article class="card step"><span>03</span><h3>Kết nối mixer</h3><p>Chọn đúng model, nhập IP mixer, kết nối cùng mạng và bắt đầu sử dụng.</p></article></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container account-wrap">
+        <div class="account-visual"><div class="account-ui"><div class="kicker">ACCOUNT & LICENSE</div><div class="account-line"><span class="account-label">TÀI KHOẢN</span><span class="account-value">Đăng ký / đăng nhập bằng email</span></div><div class="account-line"><span class="account-label">XÁC NHẬN</span><span class="account-value">Email xác nhận & quên mật khẩu</span></div><div class="account-line"><span class="account-label">LICENSE</span><span class="account-value">Quản lý quyền sử dụng và thiết bị</span></div><div class="account-line"><span class="account-label">UPDATE</span><span class="account-value">Kiểm tra bản mới trong app</span></div></div></div>
+        <div><span class="kicker">TÀI KHOẢN ND AUTO MIXING</span><h2 style="font-size:34px;margin:10px 0 18px">Đăng ký, đăng nhập và quản lý license trong app</h2><div class="account-grid"><article class="account-card"><b>01</b><h3>Email xác nhận</h3><p>Luồng xác nhận email đã được triển khai cho tài khoản mới.</p></article><article class="account-card"><b>02</b><h3>Quên mật khẩu</h3><p>Khách có thể nhận email đặt lại mật khẩu và đăng nhập lại bằng mật khẩu mới.</p></article><article class="account-card"><b>03</b><h3>License theo tài khoản</h3><p>Quyền sử dụng được quản lý theo tài khoản và thiết bị.</p></article><article class="account-card"><b>04</b><h3>Cập nhật tự động</h3><p>Ứng dụng có thể phát hiện bản mới, tải, kiểm tra và cập nhật.</p></article></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="updates">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">CẬP NHẬT</span><h2>Thông tin phiên bản</h2></div><p>Chỉ công bố những phần đã sẵn sàng. Các mục đang thử nghiệm được ghi rõ trạng thái.</p></div>
+        <div class="updates"><article class="card update-card"><h3>Đổi tên thành ND Auto Mixing</h3><p>NAUDIO Smart Mixing nay mang tên ND Auto Mixing, trang web chuyển về địa chỉ mới (địa chỉ cũ tự chuyển sang). Tài khoản, license, cài đặt và cách dùng giữ nguyên. Tên mới hiện trong app từ bản Lite 1.0.231 và bản đầy đủ kế tiếp: bấm CẬP NHẬT trong app như thường lệ.</p><time>10.12.2026</time></article><article class="card update-card"><h3>ND Auto Mixing Lite v1.0.230</h3><p>Ra mắt bản Lite cho Behringer XR12 / XR16 và Midas MR12 trên máy cấu hình thấp: đủ các trang điều khiển mixer, AFB, Auto Fader, Auto FX và Dynamic Vocal; không kèm Live Host nên gói chỉ khoảng một nửa (123 MB), meter và RTA vẽ nhẹ hơn. Bản ND Auto Mixing đầy đủ vẫn dùng như cũ cho mọi mixer.</p><time>10.12.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.213</h3><p>Sửa lỗi app bị tắt đột ngột khi đóng hoặc khi tự chuyển sang chế độ XR / MR, trong lúc mixer X32 / M32 đã mất kết nối mà Live Host còn giữ routing insert (lỗi này cũng làm nút CẬP NHẬT đóng app không bình thường). Bấm nút trên hộp thông báo không còn làm app bị tắt.</p><time>05.12.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.212</h3><p>Plug-in chống hú AI NAUDIO HowlGuard 1.2.0 đi kèm app: mở app là plug-in tự cài, dùng trong Live Host (bấm + Plug-in). Cắt hú, giảm ồn và giảm tiếng vang dội lại, giữ tiếng giọng. Dùng thử 7 ngày, tính từ lần đầu gắn plug-in vào rack (lần đầu cần đăng nhập tài khoản ND Auto Mixing và có Internet); plug-in có license riêng, cùng email tài khoản. Thêm nút TRỢ GIÚP và phím F1: hỏi bằng câu thường, app đọc mixer (không ghi gì) và chỉ ra chỗ sai.</p><time>05.12.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.210</h3><p>Ô TÀI KHOẢN hiện gói đã mua: CÒN … NGÀY với gói có hạn, ACTIVE VĨNH VIỄN với gói vĩnh viễn (hiện sau lần đăng nhập đầu tiên với bản này). Cửa sổ tài khoản và các thông báo của app theo ngôn ngữ đang chọn (13 thứ tiếng). Đăng xuất vẫn nhớ email và mật khẩu; đăng nhập lại khi máy không có Internet sẽ báo rõ CẦN KẾT NỐI INTERNET.</p><time>02.12.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.209</h3><p>RTA trên trang EQ (mọi mixer X32 / M32 và XR / MR): sóng mượt hơn; ô Bar hiện RTA 100 band dạng cột như X32-Edit / X-AIR Edit; ô Auto tự nâng hình để giọng nói trên XR / MR không còn nằm sát đáy. Chỉ đổi cách hiển thị, không ghi gì xuống mixer.</p><time>02.12.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.207</h3><p>Cửa sổ tài khoản nói rõ lý do khi không được dùng thử 7 ngày (ví dụ máy đã dùng thử với email khác). Live Host trên XR / MR không còn văng khi chọn CH17 trở lên; chữ trang Auto Fader không còn bị mất; Auto FX nhận nhạc đi qua BUS NHẠC.</p><time>30.11.2026</time></article><article class="card update-card"><h3>YouTube Play 5in1 (miễn phí)</h3><p>Bản miễn phí, không cần key: phát YouTube ra màn LED, PAD nhạc lễ, điều khiển bằng điện thoại. Khung ĐANG PHÁT TRÊN MÀN PHỤ có tạm dừng, tua, bài kế, âm lượng; cửa sổ Mã QR báo khi tường lửa Windows chặn điện thoại.</p><time>30.11.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.205</h3><p>FX RETURN trên XR18 / X18 / MR18: mixer rớt rồi quay lại với IP khác, Guard nay đi theo đúng mixer và trả FX RETURN về FX nội bộ. Nếu FX RETURN bị kẹt ở USB, bấm lại là app tự trả về rồi bật lên. Nên đặt IP tĩnh cho mixer.</p><time>27.11.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.204</h3><p>Báo lỗi khi dùng WiFi của mixer: báo lỗi chưa gửi được (không có Internet) được giữ lại và tự gửi khi máy có mạng. Sau khi app bị tắt do lỗi, lần mở sau app đọc nhật ký lỗi của Windows và hỏi gửi báo lỗi, kèm tên lỗi.</p><time>26.11.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.203</h3><p>Đổi máy cho tài khoản: khi license đang ở máy khác, app báo tên máy đó và cho chuyển license sang máy mới (1 lần / 7 ngày, tối đa 3 lần / 12 tháng). Cài lại Windows trên cùng máy không tính lượt; license gắn thêm mainboard để chống sao chép ổ đĩa.</p><time>26.11.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.202</h3><p>XR / MR: AFB có bus nhạc stereo, tự đặt tên VOCAL / INSTRUMENT, chỉ bus vocal và bus nhạc vào LR; không còn bắt phục hồi routing. Trang Main bấm được LR / DCA / Mute group của Bus, Aux, FX.</p><time>25.11.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.200</h3><p>Live Host: rack thiếu plug-in không còn làm hỏng việc lưu cả phiên; các rack khác vẫn lưu bình thường.</p><time>25.11.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.199</h3><p>Nút BÁO LỖI trong app: gửi nhật ký và ảnh app cho ND Auto Mixing để sửa lỗi nhanh. App tự ghi lại lỗi khi bị văng.</p><time>25.11.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.198</h3><p>Trang EQ: khung RACK 13 / 14 không còn đè lên biểu đồ EQ trên màn hình nhỏ hoặc scale cao (ví dụ 2880 x 1920 ở 200 %).</p><time>25.11.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.197</h3><p>Màn hình nền mới có Dynamic EQ và Recorder, ghi đủ các dòng mixer X32 / M32 và XR / MR. Khách đang dùng v1.0.196 bấm CẬP NHẬT trong app.</p><time>25.11.2026</time></article><article class="card update-card"><h3>ND Auto Mixing v1.0.196</h3><p>Bản đầu tiên có nút CẬP NHẬT trong app. Khung AFB nổi (AFB / FADER / AUTO FX / Dynamic Vocal / Xóa notch), FADER bật một lần bấm.</p><time>25.11.2026</time></article><article class="card update-card"><h3>X32 đã test thực tế</h3><p>Kết nối, RTA và luồng AFB đã được kiểm tra trên hệ thống thực tế.</p><time>07.09.2026</time></article><article class="card update-card"><h3>QU-32 đang xác minh</h3><p>Đã có Stage1C kết nối/RTA nhưng chờ khách test trước khi tiếp tục và công bố chính thức.</p><time>Trạng thái hiện tại</time></article></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">FAQ</span><h2>Câu hỏi thường gặp</h2></div></div>
+        <div class="faq-grid"><article class="card faq"><h3>Không nhận được email xác nhận?</h3><p>Kiểm tra Spam/Promotions và bảo đảm email đăng ký đã nhập đúng. Nếu vẫn chưa có, liên hệ ND Auto Mixing để kiểm tra.</p></article><article class="card faq"><h3>Quên mật khẩu thì sao?</h3><p>Trong cửa sổ Tài khoản, nhập email và bấm QUÊN MẬT KHẨU để nhận liên kết đặt lại.</p></article><article class="card faq"><h3>App có cần Internet liên tục?</h3><p>Tài khoản/license có cơ chế xác thực online và quyền sử dụng offline theo chính sách license.</p></article><article class="card faq"><h3>QU-32 đã hỗ trợ chính thức chưa?</h3><p>Chưa. Model này đang ở giai đoạn xác minh thực tế và sẽ chỉ công bố chính thức sau khi test hoàn tất.</p></article></div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact"><div class="container"><div class="cta-box"><div><span class="kicker">LIÊN HỆ HỖ TRỢ</span><h2>Nhận license hoặc cần hỗ trợ cài đặt?</h2><p>Liên hệ ND Auto Mixing để được hướng dẫn đúng theo mixer và thiết bị đang sử dụng.</p></div><a class="btn btn-primary" href="#">Liên hệ ND Auto Mixing</a></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-row"><div><strong>ND Auto Mixing</strong> · Smart Audio Solutions</div><div class="legal"><a href="#">Chính sách bảo mật</a><a href="#">Điều khoản sử dụng</a><a href="#">Chính sách license</a></div><div>© 2026 ND Auto Mixing</div></div></footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      [
+        { part: '/releases/download/mixing-v1.0.213/NAUDIO_SMART_MIXING_v1.0.213.zip', file: 'NAUDIO_SMART_MIXING_v1.0.213.zip', version: '1.0.213', edition: 'full' },
+        { part: '/releases/download/mixing-lite-v1.0.230/NAUDIO_SMART_MIXING_LITE_v1.0.230.zip', file: 'NAUDIO_SMART_MIXING_LITE_v1.0.230.zip', version: '1.0.230', edition: 'lite' }
+      ].forEach(function (pkg) {
+        document.querySelectorAll('a[href*="' + pkg.part + '"]').forEach(function (link) {
+          link.addEventListener('click', function () {
+            if (typeof gtag === 'function') {
+              gtag('event', 'download_windows', {
+                file_name: pkg.file,
+                app_version: pkg.version,
+                edition: pkg.edition,
+                platform: 'Windows'
+              });
+            }
+          });
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
