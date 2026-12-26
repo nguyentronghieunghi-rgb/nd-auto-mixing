@@ -1,11 +1,11 @@
 {
   "product": "ND_AUTO_MIXING",
   "channel": "stable",
-  "version": "1.0.286",
-  "build": "QA286B",
+  "version": "1.0.290",
+  "build": "QA290",
   "update_available": true,
-  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.286/ND_AUTO_MIXING_v1.0.286.zip",
-  "sha256": "1385C5831735708FFCF6E063F7EFB31A30A2A263DCE4BBE3982B56A256CDC0F1",
-  "size": 276961250,
-  "release_notes": "LƯU Ý: XR12 / XR16 / MR12 nay dùng bản ND Auto Mixing Lite (tải ở trang web ND Auto Mixing); nếu đang dùng các mixer này thì ĐỪNG cập nhật bản đầy đủ. Mới: AFB có thêm bộ dò riêng từ 1,6 kHz trở lên, bắt tiếng rít dải cao tốt hơn khi đang hát; giao diện kiểu kim loại (đổi lại kiểu cũ ở Setup > GUI > Giao diện fader); trang Overview; cảm ứng một chạm; sửa Dual Combinator band 2 đến 5; Mackie DL32R bản thử nghiệm. App mang tên mới ND Auto Mixing; tài khoản, license và cài đặt giữ nguyên."
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.290/ND_AUTO_MIXING_v1.0.290.zip",
+  "sha256": "C60C6CACB77E8186F6A0C3E05789C17AA4DECE993004A5E9F4D9CF07398239EB",
+  "size": 279563114,
+  "release_notes": "LƯU Ý: XR12 / XR16 / MR12 dùng bản ND Auto Mixing Lite (tải ở trang web ND Auto Mixing); nếu đang dùng các mixer này thì ĐỪNG cập nhật bản đầy đủ. Mới: Dynamic Vocal có nút BẬT / TẮT riêng trong cửa sổ của nó; bật AFB không còn tự bật Dynamic, muốn dùng thì bấm nút này. Giao diện kim loại có thêm cho trang AFB, Auto Fader, Auto FX và cửa sổ Dynamic Vocal (đổi lại kiểu cũ ở Setup > GUI > Giao diện fader). Tài khoản, license và cài đặt giữ nguyên."
 }
