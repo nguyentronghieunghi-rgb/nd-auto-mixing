@@ -1,11 +1,11 @@
 {
   "product": "ND_AUTO_MIXING_LITE",
   "channel": "stable",
-  "version": "1.0.286",
-  "build": "QA286C",
+  "version": "1.0.290",
+  "build": "QA290",
   "update_available": true,
-  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-lite-v1.0.286/ND_AUTO_MIXING_LITE_v1.0.286.zip",
-  "sha256": "FA36237AF2F166F674B37C4955600E603B108FC9FA1EB303EAD2003F68B86A2C",
-  "size": 157758268,
-  "release_notes": "AFB có thêm bộ dò riêng từ 1,6 kHz trở lên: bắt tiếng rít dải cao tốt hơn khi đang hát. Thêm trang Overview xem tất cả fader trên một màn hình, thêm giao diện kim loại (bật ở Setup > GUI > Giao diện fader). App mang tên mới ND Auto Mixing; tài khoản, license và cài đặt giữ nguyên."
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-lite-v1.0.290/ND_AUTO_MIXING_LITE_v1.0.290.zip",
+  "sha256": "9946D4CAEDDE7FE3655DD0EA675AA5E31F3273B2468005B5A7E1B423FC84CBD3",
+  "size": 160360236,
+  "release_notes": "Dynamic Vocal có nút BẬT / TẮT riêng trong cửa sổ của nó; bật AFB không còn tự bật Dynamic, muốn dùng thì bấm nút này. Giao diện kim loại có thêm cho trang AFB, Auto Fader, Auto FX và cửa sổ Dynamic Vocal (bật ở Setup > GUI > Giao diện fader). Tài khoản, license và cài đặt giữ nguyên."
 }
