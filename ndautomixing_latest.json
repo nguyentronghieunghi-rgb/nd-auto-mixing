@@ -1,11 +1,11 @@
 {
   "product": "ND_AUTO_MIXING",
   "channel": "stable",
-  "version": "1.0.294",
-  "build": "QA294",
+  "version": "1.0.299",
+  "build": "QA299",
   "update_available": true,
-  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.294/ND_AUTO_MIXING_v1.0.294.zip",
-  "sha256": "B1E5AEF749D9736C4EDA3697AF1A6AE0AC02A930418631BE9E9F417F2ECF16EF",
-  "size": 279759646,
-  "release_notes": "LƯU Ý: XR12 / XR16 / MR12 dùng bản ND Auto Mixing Lite (tải ở trang web ND Auto Mixing); nếu đang dùng các mixer này thì ĐỪNG cập nhật bản đầy đủ. Mới: có HƯỚNG DẪN từng bước trên màn hình cho AFB, Auto Fader, Auto FX và Live Host. XR18 / X18 / MR18: sửa lỗi bấm BẬT Dynamic Vocal mà không lên vì mixer bỏ sót lệnh. Sửa hai lỗi app tự tắt: khi AFB đang đóng và khi chạm tay vào chữ trong ô chọn. Nếu đang dùng bản cũ hơn 1.0.290: bật AFB không còn tự bật Dynamic Vocal, muốn dùng thì bấm nút BẬT trong cửa sổ của nó. Tài khoản, license và cài đặt giữ nguyên."
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.299/ND_AUTO_MIXING_v1.0.299.zip",
+  "sha256": "56A299630A946E29F668FAD499EF417D3AD2F237424AF3C3F9D61A237318F7DD",
+  "size": 279791201,
+  "release_notes": "LƯU Ý: XR12 / XR16 / MR12 dùng bản ND Auto Mixing Lite (tải ở trang web ND Auto Mixing); nếu đang dùng các mixer này thì ĐỪNG cập nhật bản đầy đủ. Mới, XR18 / X18 / MR18: app tự nối lại với mixer sau khi rớt mạng, và tự tìm lại đúng mixer đang dùng nếu nó đổi địa chỉ IP. AFB + Auto Fader: mic được hạ xuống trước mỗi lần cắt hú; rớt kết nối không còn làm sai mức BASE. Sau khi mất kết nối, AFB vẫn TẮT để an toàn: kiểm tra lại rồi bấm BẬT AFB. Nếu đang dùng bản cũ hơn 1.0.290: bật AFB không còn tự bật Dynamic Vocal, muốn dùng thì bấm nút BẬT trong cửa sổ của nó. Tài khoản, license và cài đặt giữ nguyên."
 }
