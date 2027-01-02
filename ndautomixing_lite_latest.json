@@ -1,11 +1,11 @@
 {
   "product": "ND_AUTO_MIXING_LITE",
   "channel": "stable",
-  "version": "1.0.294",
-  "build": "QA294",
+  "version": "1.0.299",
+  "build": "QA299",
   "update_available": true,
-  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-lite-v1.0.294/ND_AUTO_MIXING_LITE_v1.0.294.zip",
-  "sha256": "A6E9FA07F0A6A0F824E3A92A98A41C800CF9B178462B0750E3016552D2053A8B",
-  "size": 160556932,
-  "release_notes": "Bản sửa lỗi. Dynamic Vocal: sửa lỗi bấm BẬT mà không lên vì mixer bỏ sót lệnh; app gửi lệnh chậm hơn và tự gửi lại khi mixer chưa nhận. Sửa hai lỗi app tự tắt: khi AFB đang đóng và khi chạm tay vào chữ trong ô chọn. Nếu đang dùng bản cũ hơn 1.0.290: bật AFB không còn tự bật Dynamic Vocal, muốn dùng thì bấm nút BẬT trong cửa sổ của nó. Tài khoản, license và cài đặt giữ nguyên."
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-lite-v1.0.299/ND_AUTO_MIXING_LITE_v1.0.299.zip",
+  "sha256": "9077B7CF5DBE04F343297DCEACD57E9B9A0B9A108207ED618517CB2F2446EC8B",
+  "size": 160588833,
+  "release_notes": "Bản sửa lỗi: app tự nối lại với mixer sau khi rớt mạng, và tự tìm lại đúng mixer đang dùng nếu nó đổi địa chỉ IP. AFB + Auto Fader: mic được hạ xuống trước mỗi lần cắt hú; rớt kết nối không còn làm sai mức BASE. Sau khi mất kết nối, AFB vẫn TẮT để an toàn: kiểm tra lại rồi bấm BẬT AFB. Nếu đang dùng bản cũ hơn 1.0.290: bật AFB không còn tự bật Dynamic Vocal, muốn dùng thì bấm nút BẬT trong cửa sổ của nó. Tài khoản, license và cài đặt giữ nguyên."
 }
